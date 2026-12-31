@@ -1,0 +1,5 @@
+charset,Shift_JIS
+craftman,1boshi / nise
+name,master
+type,shell
+craftmanw,イチボシ　／　にせ

@@ -1,0 +1,105 @@
+
+＠username
+（ユーザ）
+
+
+
+＠sakura.recommendbuttoncaption
+彼方のおすすめ(&P)
+
+＠kero.recommendbuttoncaption
+奏子のおすすめ(&P)
+
+＠char2.recommendbuttoncaption
+制作関係リンク(&P)
+
+
+
+＊char2.recommendsites
+　配布元
+http://lnx.flop.jp/
+
+＊char2.recommendsites
+　更新記録
+http://lost-nd-xxx.hateblo.jp/archive/category/%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E6%9B%B4%E6%96%B0%EF%BC%9A%E4%BA%BA%E9%AD%9A%E5%A7%AB%E5%90%8C%E7%9B%9F
+
+＊char2.recommendsites
+　連絡先
+http://lnx.flop.jp/form/postmail.html
+
+＊char2.recommendsites
+　おへんじ
+https://lost-nd-xxx.hateblo.jp/category/%E3%81%8A%E3%81%B8%E3%82%93%E3%81%98
+
+
+
+＊char2.recommendsites
+-
+
+＊char2.recommendsites
+　他のキャラクタを探す
+
+＊char2.recommendsites
+GHOST TOWN
+http://ghosttown.mikage.jp/
+
+
+
+＊char2.recommendsites
+-
+
+＊char2.recommendsites
+　他のふきだしを探す
+
+＊char2.recommendsites
+BALLOON TOWN
+http://ghosttown.mikage.jp/balloontown.html
+
+
+
+＊char2.recommendsites
+-
+
+＊char2.recommendsites
+　「伺か」関係のニュースなど
+
+＊char2.recommendsites
+Disc-2
+http://disc2.s56.xrea.com/
+
+＊char2.recommendsites
+伺か情報ブログ「ghost-log」
+https://ghost-log.net/
+
+＊char2.recommendsites
+ゴースト更新フィード 「ゴーストキャプターさくら」
+http://buynowforsale.shillest.net/ghosts/
+
+
+
+＊sakura.recommendsites
+　▼落語▼
+
+＊sakura.recommendsites
+公益社団法人 落語芸術協会φ（youtubeφ）
+https://www.youtube.com/channel/UCTf61506mv_XhKYWZE2jE4A/
+
+
+
+＊kero.recommendsites
+　▼音楽▼
+
+＊kero.recommendsites
+OTTAVA
+https://ottava.jp/
+
+＊kero.recommendsites
+クラシック・ラジオ [クラシック音楽のインターネットラジオ局]
+http://classical.morrie.biz/index.html
+
+＊kero.recommendsites
+　▼読み物▼
+
+＊kero.recommendsites
+青空文庫　Aozora Bunko
+http://www.aozora.gr.jp/

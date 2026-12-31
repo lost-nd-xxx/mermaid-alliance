@@ -1,0 +1,13 @@
+charset,Shift_JIS
+type,ghost
+name,l‹›•P“¯–¿
+shiori,satori.dll
+craftman,lost_nd_xxx
+sakura.name,\˜a–ì‘t‘¾
+kero.name,\˜a–ì‘tq
+char2.name,‚Ü‚¢‚ñ‚¿‚á‚ñ
+homeurl,https://lnx.flop.jp/ukgk/ghost/merd/
+craftmanurl,https://lnx.flop.jp/
+icon,icon.ico
+balloon,“¯–¿‚Î‚é[‚ñ
+default.balloon.path,MerD_balloon

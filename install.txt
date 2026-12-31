@@ -1,0 +1,6 @@
+charset, Shift_JIS
+type,ghost
+name,l‹›•P“¯–¿
+directory,Mer_D
+refresh,0
+balloon.directory,MerD_balloon

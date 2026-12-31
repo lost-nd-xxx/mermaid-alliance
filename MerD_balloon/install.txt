@@ -1,0 +1,5 @@
+charset,Shift_JIS
+type,balloon
+name,“¯–¿‚Î‚é[‚ñ
+directory,MerD_balloon
+accept,\˜a–ì‘t‘¾
