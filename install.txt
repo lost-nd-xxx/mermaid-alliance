@@ -1,6 +1,6 @@
-charset, Shift_JIS
+charset, UTF-8
 type,ghost
-name,l‹›•P“¯–¿
+name,äººé­šå§«åŒç›Ÿ
 directory,Mer_D
 refresh,0
 balloon.directory,MerD_balloon

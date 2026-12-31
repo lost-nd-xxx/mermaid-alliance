@@ -1,5 +1,6 @@
-charset,Shift_JIS
-name,“¯–¿‚Î‚é[‚ñ
+charset,UTF-8
+readme.charset,UTF-8
+name,åŒç›Ÿã°ã‚‹ãƒ¼ã‚“
 type,balloon
 craftman,lost_nd_xxx
 craftmanurl,http://lnx.flop.jp/
@@ -13,7 +14,7 @@ validrect.right,0
 validrect.bottom,-15
 wordwrappoint.x,-33
 
-font.name,‚l‚r ƒSƒVƒbƒN
+font.name,ï¼­ï¼³ ã‚´ã‚·ãƒƒã‚¯
 font.height,12
 
 font.color.r,192
@@ -87,7 +88,7 @@ sstpmarker.y,-16
 sstpmessage.x,29
 sstpmessage.y,-17
 
-sstpmessage.font.name,‚l‚r ƒSƒVƒbƒN
+sstpmessage.font.name,ï¼­ï¼³ ã‚´ã‚·ãƒƒã‚¯
 sstpmessage.font.height,10
 sstpmessage.font.color.r,243
 sstpmessage.font.color.g,243
@@ -96,7 +97,7 @@ sstpmessage.font.color.b,243
 number.xr,-28
 number.y,-17
 
-number.font.name,‚l‚r ƒSƒVƒbƒN
+number.font.name,ï¼­ï¼³ ã‚´ã‚·ãƒƒã‚¯
 number.font.height,10
 number.font.color.r,192
 number.font.color.g,192
@@ -112,5 +113,5 @@ communicatebox.y,18
 communicatebox.width,301
 communicatebox.height,18
 
-recommended.ghost,l‹›•P“¯–¿
+recommended.ghost,äººé­šå§«åŒç›Ÿ
 recommended.ghost.path,Mer_D

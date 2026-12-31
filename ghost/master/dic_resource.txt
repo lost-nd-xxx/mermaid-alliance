@@ -1,105 +1,105 @@
 
-—username
-iƒ†[ƒUj
+ï¼ username
+ï¼ˆãƒ¦ãƒ¼ã‚¶ï¼‰
 
 
 
-—sakura.recommendbuttoncaption
-”Ş•û‚Ì‚¨‚·‚·‚ß(&P)
+ï¼ sakura.recommendbuttoncaption
+å½¼æ–¹ã®ãŠã™ã™ã‚(&P)
 
-—kero.recommendbuttoncaption
-‘tq‚Ì‚¨‚·‚·‚ß(&P)
+ï¼ kero.recommendbuttoncaption
+å¥å­ã®ãŠã™ã™ã‚(&P)
 
-—char2.recommendbuttoncaption
-§ìŠÖŒWƒŠƒ“ƒN(&P)
+ï¼ char2.recommendbuttoncaption
+åˆ¶ä½œé–¢ä¿‚ãƒªãƒ³ã‚¯(&P)
 
 
 
-–char2.recommendsites
-@”z•zŒ³
+ï¼Šchar2.recommendsites
+ã€€é…å¸ƒå…ƒ
 http://lnx.flop.jp/
 
-–char2.recommendsites
-@XV‹L˜^
+ï¼Šchar2.recommendsites
+ã€€æ›´æ–°è¨˜éŒ²
 http://lost-nd-xxx.hateblo.jp/archive/category/%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E6%9B%B4%E6%96%B0%EF%BC%9A%E4%BA%BA%E9%AD%9A%E5%A7%AB%E5%90%8C%E7%9B%9F
 
-–char2.recommendsites
-@˜A—æ
+ï¼Šchar2.recommendsites
+ã€€é€£çµ¡å…ˆ
 http://lnx.flop.jp/form/postmail.html
 
-–char2.recommendsites
-@‚¨‚Ö‚ñ‚¶
+ï¼Šchar2.recommendsites
+ã€€ãŠã¸ã‚“ã˜
 https://lost-nd-xxx.hateblo.jp/category/%E3%81%8A%E3%81%B8%E3%82%93%E3%81%98
 
 
 
-–char2.recommendsites
+ï¼Šchar2.recommendsites
 -
 
-–char2.recommendsites
-@‘¼‚ÌƒLƒƒƒ‰ƒNƒ^‚ğ’T‚·
+ï¼Šchar2.recommendsites
+ã€€ä»–ã®ã‚­ãƒ£ãƒ©ã‚¯ã‚¿ã‚’æ¢ã™
 
-–char2.recommendsites
+ï¼Šchar2.recommendsites
 GHOST TOWN
 http://ghosttown.mikage.jp/
 
 
 
-–char2.recommendsites
+ï¼Šchar2.recommendsites
 -
 
-–char2.recommendsites
-@‘¼‚Ì‚Ó‚«‚¾‚µ‚ğ’T‚·
+ï¼Šchar2.recommendsites
+ã€€ä»–ã®ãµãã ã—ã‚’æ¢ã™
 
-–char2.recommendsites
+ï¼Šchar2.recommendsites
 BALLOON TOWN
 http://ghosttown.mikage.jp/balloontown.html
 
 
 
-–char2.recommendsites
+ï¼Šchar2.recommendsites
 -
 
-–char2.recommendsites
-@uf‚©vŠÖŒW‚Ìƒjƒ…[ƒX‚È‚Ç
+ï¼Šchar2.recommendsites
+ã€€ã€Œä¼ºã‹ã€é–¢ä¿‚ã®ãƒ‹ãƒ¥ãƒ¼ã‚¹ãªã©
 
-–char2.recommendsites
+ï¼Šchar2.recommendsites
 Disc-2
 http://disc2.s56.xrea.com/
 
-–char2.recommendsites
-f‚©î•ñƒuƒƒOughost-logv
+ï¼Šchar2.recommendsites
+ä¼ºã‹æƒ…å ±ãƒ–ãƒ­ã‚°ã€Œghost-logã€
 https://ghost-log.net/
 
-–char2.recommendsites
-ƒS[ƒXƒgXVƒtƒB[ƒh uƒS[ƒXƒgƒLƒƒƒvƒ^[‚³‚­‚çv
+ï¼Šchar2.recommendsites
+ã‚´ãƒ¼ã‚¹ãƒˆæ›´æ–°ãƒ•ã‚£ãƒ¼ãƒ‰ ã€Œã‚´ãƒ¼ã‚¹ãƒˆã‚­ãƒ£ãƒ—ã‚¿ãƒ¼ã•ãã‚‰ã€
 http://buynowforsale.shillest.net/ghosts/
 
 
 
-–sakura.recommendsites
-@¥—Œê¥
+ï¼Šsakura.recommendsites
+ã€€â–¼è½èªâ–¼
 
-–sakura.recommendsites
-Œö‰vĞ’c–@l —ŒêŒ|p‹¦‰ïƒÓiyoutubeƒÓj
+ï¼Šsakura.recommendsites
+å…¬ç›Šç¤¾å›£æ³•äºº è½èªèŠ¸è¡“å”ä¼šÏ†ï¼ˆyoutubeÏ†ï¼‰
 https://www.youtube.com/channel/UCTf61506mv_XhKYWZE2jE4A/
 
 
 
-–kero.recommendsites
-@¥‰¹Šy¥
+ï¼Škero.recommendsites
+ã€€â–¼éŸ³æ¥½â–¼
 
-–kero.recommendsites
+ï¼Škero.recommendsites
 OTTAVA
 https://ottava.jp/
 
-–kero.recommendsites
-ƒNƒ‰ƒVƒbƒNEƒ‰ƒWƒI [ƒNƒ‰ƒVƒbƒN‰¹Šy‚ÌƒCƒ“ƒ^[ƒlƒbƒgƒ‰ƒWƒI‹Ç]
+ï¼Škero.recommendsites
+ã‚¯ãƒ©ã‚·ãƒƒã‚¯ãƒ»ãƒ©ã‚¸ã‚ª [ã‚¯ãƒ©ã‚·ãƒƒã‚¯éŸ³æ¥½ã®ã‚¤ãƒ³ã‚¿ãƒ¼ãƒãƒƒãƒˆãƒ©ã‚¸ã‚ªå±€]
 http://classical.morrie.biz/index.html
 
-–kero.recommendsites
-@¥“Ç‚İ•¨¥
+ï¼Škero.recommendsites
+ã€€â–¼èª­ã¿ç‰©â–¼
 
-–kero.recommendsites
-Â‹ó•¶ŒÉ@Aozora Bunko
+ï¼Škero.recommendsites
+é’ç©ºæ–‡åº«ã€€Aozora Bunko
 http://www.aozora.gr.jp/

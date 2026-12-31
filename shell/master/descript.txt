@@ -1,5 +1,6 @@
-charset,Shift_JIS
+charset,UTF-8
+readme.charset,UTF-8
 craftman,1boshi / nise
 name,master
 type,shell
-craftmanw,ƒCƒ`ƒ{ƒV@^@‚É‚¹
+craftmanw,ã‚¤ãƒãƒœã‚·ã€€ï¼ã€€ã«ã›

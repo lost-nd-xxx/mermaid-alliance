@@ -1,6 +1,6 @@
-ƒtƒŠ[ƒVƒFƒ‹uAtratav{‚È‚ñ‚Æ‚©‹@J‚Æƒp[ƒcƒZƒbƒgu­”N­—v‚Åo—Í‚µ‚½‚à‚Ì
+ãƒ•ãƒªãƒ¼ã‚·ã‚§ãƒ«ã€ŒAtrataã€ï¼‹ãªã‚“ã¨ã‹æ©ŸJã¨ãƒ‘ãƒ¼ãƒ„ã‚»ãƒƒãƒˆã€Œå°‘å¹´å°‘å¥³ã€ã§å‡ºåŠ›ã—ãŸã‚‚ã®
 
 Special Thanks!
-ƒIƒgƒqƒÕ’n	ihttp://1boshi.eek.jp/j
-‹V“TƒI[	ihttp://albireo.watson.jp/j
-ƒLƒƒƒ‰ƒNƒ^[‚È‚ñ‚Æ‚©J	ihttp://sourceforge.jp/projects/charactermanaj/j
+ã‚ªãƒˆãƒ’ãƒ¡è·¡åœ°	ï¼ˆhttp://1boshi.eek.jp/ï¼‰
+å„€å…¸ã‚ªãƒ¼	ï¼ˆhttp://albireo.watson.jp/ï¼‰
+ã‚­ãƒ£ãƒ©ã‚¯ã‚¿ãƒ¼ãªã‚“ã¨ã‹J	ï¼ˆhttp://sourceforge.jp/projects/charactermanaj/ï¼‰

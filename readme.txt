@@ -1,67 +1,67 @@
-�y�S�[�X�g(NAMED)���z		�l���P����
-�y��Җ��z			lost_nd_xxx
-�y�A����z			http://lnx.flop.jp/
+【ゴースト(NAMED)名】		人魚姫同盟
+【作者名】			lost_nd_xxx
+【連絡先】			http://lnx.flop.jp/
 
 
 
-�y���炷���z
-�E�\�a��t���Ə\�a��t�q�́A�o�q�ł���B
-�E�t���͎��񂾁B
-�E�ޕ��Ƒt�q�́A���������񂾁B
+【あらすじ】
+・十和野奏太と十和野奏子は、双子である。
+・奏太は死んだ。
+・彼方と奏子は、同盟を結んだ。
 
-�P�@�������́A�t�������̐���������Ȃ����ƁB
-�Q�@�P�̖ړI�Ɍ���A�������͋��͂��������ƁB
-
-
-�y���E�ρz
-�t���i�������j�͎��񂾁B
-�ޕ��i���Ȃ��j�͑t�����D���B
-�t�q�i���Ȃ��j�͔ޕ��������B
+１　同盟員は、奏太をこの世から消さないこと。
+２　１の目的に限り、同盟員は協力しあうこと。
 
 
-�y�o��l���z
-�ޕ�/\0
-���i�F�{�l���킭�u����Ȃ��̂͂Ȃ���v
-�t�q/\1
-���i�F�{�l���킭�u�䂩���������I�v
-�܂��񂿂��/\p[2]
-���i�F�{�l���킭�u���₵�����v
+【世界観】
+奏太（そうた）は死んだ。
+彼方（かなた）は奏太が好き。
+奏子（かなこ）は彼方が嫌い。
 
 
-�y��������z
-�E�p�\�R���i�܂��񂿂��j���_�u���N���b�N����Ɠ����ݒ�
-�E����ȊO�̐l�����_�u���N���b�N����ƒ���܂�
-�E�G�܂��̓^�X�N�g���C�A�C�R�����E�N���b�N�Ŗ{�̐ݒ�/�{�̋@�\
-�ESSP�{�̂�RSS�Z���T�@�\�ɓo�^���ꂽ�|�b�h�L���X�g���������邽�߂̐ݒ肪����܂�
+【登場人物】
+彼方/\0
+性格：本人いわく「そんなものはないよ」
+奏子/\1
+性格：本人いわく「ゆかいつうかい！」
+まいんちゃん/\p[2]
+性格：本人いわく「いやしけい」
 
 
-�y�V���[�g�J�b�g�L�[�z
-�y�F���b
-�l�F�ݒ�
+【操作説明】
+・パソコン（まいんちゃん）をダブルクリックすると内部設定
+・それ以外の人物をダブルクリックすると喋ります
+・絵またはタスクトレイアイコンを右クリックで本体設定/本体機能
+・SSP本体のRSSセンサ機能に登録されたポッドキャストを視聴するための設定があります
 
 
-�y�ӎ��z
-���X/�����ǃJ�X�^��
-�@������
-�@�@http://ms.shillest.net/
+【ショートカットキー】
+Ｚ：発話
+Ｍ：設定
 
-�V�F���uAtrata�v
-�@�I�g�q���Ւn
-�@�@http://1boshi.eek.jp/
 
-�u�L�����N�^�[�Ȃ�Ƃ�J�v�i�������ł͂���܂���j
-�@�@http://sourceforge.jp/projects/charactermanaj/
+【謝辞】
+里々/整備班カスタム
+　整備班
+　　http://ms.shillest.net/
 
-�u���N�����v
-�@�U�T�I�[
-�@�@http://albireo.watson.jp/
+シェル「Atrata」
+　オトヒメ跡地
+　　http://1boshi.eek.jp/
 
-�摜�f�ށi�A�C�R���A�I�[�i�[�h���[�w�i�摜�j
-�@fiddle-de-dee
-�@�@http://fiddle-de-dee.sakura.ne.jp/
+「キャラクターなんとかJ」（同梱物ではありません）
+　　http://sourceforge.jp/projects/charactermanaj/
 
-�L�q�̎Q�l
-�@UKADOC project
-�@�@http://ssp.shillest.net/ukadoc/manual/
-�@���Xwiki
-�@�@http://soliton.sub.jp/satori/
+「少年少女」
+　偽典オー
+　　http://albireo.watson.jp/
+
+画像素材（アイコン、オーナードロー背景画像）
+　fiddle-de-dee
+　　http://fiddle-de-dee.sakura.ne.jp/
+
+記述の参考
+　UKADOC project
+　　http://ssp.shillest.net/ukadoc/manual/
+　里々wiki
+　　http://soliton.sub.jp/satori/
