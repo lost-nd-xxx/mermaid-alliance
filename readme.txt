@@ -65,3 +65,5 @@
 　　http://ssp.shillest.net/ukadoc/manual/
 　里々wiki
 　　http://soliton.sub.jp/satori/
+
+※シェルは第三者（にせ様「少年少女」、1boshi様「Atrata」）の素材です。再配布はできません。
