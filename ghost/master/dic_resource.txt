@@ -21,7 +21,7 @@ http://lnx.flop.jp/
 
 ＊char2.recommendsites
 　更新記録
-http://lost-nd-xxx.hateblo.jp/archive/category/%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E6%9B%B4%E6%96%B0%EF%BC%9A%E4%BA%BA%E9%AD%9A%E5%A7%AB%E5%90%8C%E7%9B%9F
+https://github.com/lost-nd-xxx/mermaid-alliance/releases
 
 ＊char2.recommendsites
 　連絡先

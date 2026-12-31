@@ -4,7 +4,7 @@ name,同盟ばるーん
 type,balloon
 craftman,lost_nd_xxx
 craftmanurl,http://lnx.flop.jp/
-homeurl,http://lnx.flop.jp/ukgk/balloon/merd_b/
+homeurl,https://raw.githubusercontent.com/lost-nd-xxx/mermaid-alliance/main/MerD_balloon/
 
 origin.x,23
 origin.y,14

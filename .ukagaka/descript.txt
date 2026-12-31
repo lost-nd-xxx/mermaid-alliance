@@ -1,0 +1,12 @@
+//meta info
+type,ghost
+name,人魚姫同盟
+uuid,anX0IY2PxfV+8Fa5QTdNLg==
+sakura.name,十和野奏太
+kero.name,十和野奏子
+has_terms,0
+craftman,ろすえん
+craftmanurl,https://lnx.flop.jp/
+homeurl,https://raw.githubusercontent.com/lost-nd-xxx/mermaid-alliance/main/
+languages,Japanese
+tags,original

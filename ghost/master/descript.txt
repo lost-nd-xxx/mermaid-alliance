@@ -7,7 +7,9 @@ craftman,lost_nd_xxx
 sakura.name,十和野奏太
 kero.name,十和野奏子
 char2.name,まいんちゃん
-homeurl,https://lnx.flop.jp/ukgk/ghost/merd/
+homeurl,https://raw.githubusercontent.com/lost-nd-xxx/mermaid-alliance/main/
+metainfo,https://raw.githubusercontent.com/lost-nd-xxx/mermaid-alliance/main/.ukagaka/
+githubrepo,https://github.com/lost-nd-xxx/mermaid-alliance
 craftmanurl,https://lnx.flop.jp/
 icon,icon.ico
 balloon,同盟ばるーん
