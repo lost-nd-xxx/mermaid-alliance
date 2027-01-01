@@ -65,7 +65,7 @@
 
 ＊同盟ばるーんが入っていないので案内する_DLする
 ＄同盟ばるーん案内中フラグ	1
-ま：\_q\b[2]DLおよびインストールします\![execute,install,url,http://lnx.flop.jp/ukgk/archive/MerD_balloon.nar,nar].\w5.\w5.\w5
+ま：\_q\b[2]DLおよびインストールします\![execute,install,url,https://github.com/lost-nd-xxx/mermaid-alliance/releases/latest/download/MerD_balloon.nar,nar].\w5.\w5.\w5
 切り替えます\![change,balloon,同盟ばるーん].\w5.\w5.\w5\_q
 
 
@@ -312,7 +312,7 @@
 \q[◆はい,ゴーストをアーカイブ更新する] / \q[◆いいえ,script:\e]\_q
 
 ＊ゴーストをアーカイブ更新する
-ま：\_q\b[6]\![execute,install,url,http://lnx.flop.jp/ukgk/archive/mermaid_alliance.nar,nar]終わったらバルーンをクリックしてください\_q\x\_qリロードします.\w5.\w5.\w5\![change,ghost,人魚姫同盟]\_q
+ま：\_q\b[6]\![execute,install,url,https://github.com/lost-nd-xxx/mermaid-alliance/releases/latest/download/mermaid_alliance.nar,nar]終わったらバルーンをクリックしてください\_q\x\_qリロードします.\w5.\w5.\w5\![change,ghost,人魚姫同盟]\_q
 
 ＊OnUpdateCheckComplete
 ＞更新ファイル発見	（Ｒ０）!=none
