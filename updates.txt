@@ -5,7 +5,7 @@ file,.ukagaka/preview/sakura.pngd1a9ac1629866ede643d72172b760f38size=173170da
 file,delete.txte5a7c40005ab99df615bfec9b0dde9fcsize=546date=2012-12-21T00:00:00
 file,ghost/master/characters.inia1bf8e3de892702cd32f939d809f5e4fsize=195date=2012-12-21T00:00:00
 file,ghost/master/descript.txta251b2b6d6e05b4d70ec0dd200ee544fsize=520date=2012-12-21T00:00:00
-file,ghost/master/dic_event.txtab591e09cf4fd8b727c99d3febe16175size=12406date=2012-12-21T00:00:00
+file,ghost/master/dic_event.txt906f8bf700f3b5f2a6d07add7a029c76size=12488date=2012-12-21T00:00:00
 file,ghost/master/dic_faq.txtfca5e6c219cce5c268c1c58942000ea9size=9578date=2012-12-21T00:00:00
 file,ghost/master/dic_kidou.txtf8de69c317a79f2aee230153e80c11c7size=2481date=2012-12-21T00:00:00
 file,ghost/master/dic_library.txt36290a57570c55df747d5fc183b453c5size=54201date=2012-12-21T00:00:00
