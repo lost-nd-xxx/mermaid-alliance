@@ -1,5 +1,5 @@
 charset,UTF-8
-file,.ukagaka/descript.txtf4146dfbd376355e05beee43b64ef782size=347date=2012-12-21T00:00:00
+file,.ukagaka/descript.txt5d4e067dedaceb93046c7b716a20bda9size=359date=2012-12-21T00:00:00
 file,.ukagaka/icon.pnge2fe8a44793715cb41def0a8d6d58ec7size=121922date=2012-12-21T00:00:00
 file,.ukagaka/preview/sakura.pngd1a9ac1629866ede643d72172b760f38size=173170date=2012-12-21T00:00:00
 file,delete.txte5a7c40005ab99df615bfec9b0dde9fcsize=546date=2012-12-21T00:00:00
@@ -19,7 +19,7 @@ file,ghost/master/satori.dll0ed0e7ae9616e4a2dbd15c89ff7a560csize=991232date=2
 file,ghost/master/satori_conf.txt834f44e330f3ec0230cfa9664257aae1size=976date=2012-12-21T00:00:00
 file,ghost/master/satori_license.txt078ffc36f3374648bf523ae197f4765csize=944date=2012-12-21T00:00:00
 file,install.txte25be31a1a149cf7ae94881ececacbbesize=108date=2012-12-21T00:00:00
-file,readme.txtd8e7bb6a027eb654f15e235b73e9a94fsize=2029date=2012-12-21T00:00:00
+file,readme.txt2e6f6725e99e80ebe0bbb64153e22600size=2176date=2012-12-21T00:00:00
 file,shell/master/dancer01.pnge00d19e87e8fbefdaeb75ff727b5ee14size=5685date=2012-12-21T00:00:00
 file,shell/master/dancer02.png8d2f66eb3f592edbbd94bc38e0614369size=5755date=2012-12-21T00:00:00
 file,shell/master/dancer03.png19af89f31e393b673e33c232a7be4375size=5795date=2012-12-21T00:00:00
